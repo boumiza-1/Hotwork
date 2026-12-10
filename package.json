@@ -1,0 +1,13 @@
+{
+  "name": "hotwork",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "web": "npm run dev -w @hotwork/web",
+    "admin": "npm run dev -w @hotwork/admin",
+    "mobile": "npm run start -w @hotwork/mobile"
+  }
+}
