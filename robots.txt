@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /Hotwork/admin.html
+Sitemap: https://boumiza-1.github.io/Hotwork/sitemap.xml
