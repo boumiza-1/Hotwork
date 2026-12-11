@@ -80,3 +80,55 @@
 .storefront dialog.immersive-detail[open]{display:flex;flex-direction:column;gap:12px;width:100%;max-width:100%;max-height:96dvh;margin:auto 0 0;border-radius:24px 24px 0 0;padding:16px}
 .immersive-detail>[data-close]{align-self:flex-end}.immersive-detail .detail-photo{min-height:240px}.immersive-detail .detail-photo img{max-height:320px}.immersive-detail>h2{font-size:28px}
 }
+
+
+/* Pistachio marketplace */
+.storefront{--ink:#23331e;--paper:#fff;--ice:#edf4dc;--lime:#b5d33f;background:#fff;color:#20251b}
+.storefront .logo span{color:#73921e}.storefront header,.storefront .main-menu{background:#fff}
+.storefront .servicebar{background:#eaf3ce;color:#304219}
+.storefront header button,.storefront .product button[data-id],.storefront .price-filter button{background:#b5d33f;color:#203013}
+.storefront .hero,.storefront .hero:has(.hero-product-image:not([hidden])){background:radial-gradient(ellipse at 76% 45%,#f1f7d9,#d2e78e 45%,#a6c641);color:#253619}
+.storefront .hero small,.storefront .hero-price strong,.storefront .hero p,.storefront .hero-price del{color:#253619}
+.storefront .hero .button{background:#263b19;color:white}.storefront .hero:after{color:#ffffff40}
+.storefront .main-menu a:hover,.storefront .menu-deal,.storefront .catalog-head small{color:#587719}
+.storefront .main-menu a:after{background:#a4c331}
+.storefront #categories button{background:#f4f6ef;color:#263b19}.storefront #categories button.active{background:#b5d33f;color:#263b19}
+.storefront #catalog{background:#fff;color:#20251b;padding:0;border-radius:0}
+.storefront .catalog-head #result-count{color:#66705c}.storefront .catalog-head h2{letter-spacing:-.035em}
+.storefront .product{background:#fff;color:#20251b;border-radius:8px;padding:0 0 10px;box-shadow:none;border:1px solid #edf0e8;overflow:hidden}
+.storefront .product>a:first-child{background:#f4f5f0;clip-path:none;border-radius:0;aspect-ratio:4/5}
+.storefront .product>a:first-child img{padding:4px}.storefront .product .alternate{background:#f4f5f0}
+.storefront .product h3,.storefront .product>small,.storefront .product>p,.storefront .product .card-qty{margin-left:10px;margin-right:10px}
+.storefront .product h3{font-size:15px;font-weight:650;line-height:1.3}.storefront .product strong{color:#425e12}
+.storefront .product>button:not(.favorite){width:calc(100% - 20px);margin-left:10px;margin-right:10px;border-radius:8px}
+.storefront .product .card-add{color:#263b19;border-color:#b5d33f;background:white}
+.storefront .product .discount{background:#eaf3ce;color:#344b12;box-shadow:none}
+.storefront .product .favorite{box-shadow:none;border:1px solid #e3e8dc}
+.storefront .flash{background:#edf5d8;color:#263b19}.storefront .flash small,.storefront .countdown{color:#425e12}
+.storefront .price-filter{background:#f8f9f5;color:#263b19}
+.storefront dialog.immersive-detail{background:#fff;color:#263b19}.immersive-detail .detail-photo{background:#f3f6e9}
+.immersive-detail #variant>button,.immersive-detail .variant-chips button[aria-pressed=true]{background:#b5d33f;color:#263b19}
+.immersive-detail #variant>#add-only{background:white;color:#263b19;border-color:#8ca72b}
+.storefront .mobile-nav a,.storefront .mobile-nav button{color:#34452b}
+.storefront.dark #catalog{background:#182016;color:#fff}.storefront.dark .product strong{color:#d2e78e}
+@media(max-width:650px){
+.storefront main{padding:10px}.storefront header{padding:10px 12px;gap:8px}.storefront header input{background:#f3f5ef;border:1px solid #dbe4c7;padding:11px 16px}
+.storefront header button{padding:9px 12px;display:flex;align-items:center;gap:5px}.storefront .logo{font-size:25px}
+.storefront .main-menu{display:none}.storefront .servicebar{padding:7px 5px;letter-spacing:0;font-size:10px}
+.storefront .hero,.storefront .hero:has(.hero-product-image:not([hidden])){min-height:245px;padding:18px 14px 46px;border-radius:12px;background:linear-gradient(120deg,#d9eb9e,#f0f6d9)}
+.storefront .hero h1{font-size:clamp(22px,6vw,30px);line-height:1.06}.storefront .hero p{font-size:12px;-webkit-line-clamp:2;margin:5px 0}
+.storefront .hero small{font-size:10px;letter-spacing:.06em}.storefront .hero-price{margin:5px 0 10px}.storefront .hero-price strong{font-size:20px}
+.storefront .hero-product-image{height:76%;top:9%;width:46%}.storefront .slider-controls{padding:2px;bottom:7px;right:8px}.storefront .slider-controls button{padding:4px 10px}
+.storefront .benefits{padding:9px 3px;margin:8px 0 14px;font-size:10px;border-bottom:1px solid #edf0e8;border-radius:0}
+.storefront main>h2{font-size:20px;margin:14px 0 4px}.storefront #categories{padding:5px 0 12px;gap:6px}.storefront #categories button{min-height:36px;border-radius:100px;padding:8px 14px;font-size:12px}
+.storefront .flash{padding:12px;border-radius:10px;margin:4px 0 14px}.storefront .flash h2{font-size:18px}
+.storefront #catalog{padding:0}.storefront .catalog-head{margin:14px 0 10px;align-items:center}.storefront .catalog-head h2{font-size:24px}.storefront .catalog-head select{padding:8px;font-size:12px}
+.storefront .price-filter{padding:8px;gap:6px;margin-bottom:10px}.storefront .price-filter label{min-width:90px;font-size:10px}.storefront .price-filter input{padding:8px;font-size:12px}.storefront .price-filter button{padding:8px;font-size:11px}
+.storefront .grid{gap:8px}.storefront .product{padding:0 0 8px}.storefront .product>a:first-child{border-radius:0}.storefront .product h3{font-size:13px;margin-top:8px}.storefront .product strong{font-size:19px}.storefront .product>p{margin-top:5px;margin-bottom:6px}
+.storefront .product .favorite{top:7px;right:7px;width:30px;height:30px}.storefront .product .discount{top:7px;left:7px}
+.storefront .product .card-qty{font-size:11px;margin-bottom:6px}.storefront .product .card-qty input{width:45px;padding:5px}
+.storefront .product>button:not(.favorite){font-size:11px;padding:9px 3px}
+.storefront .mobile-nav{border-radius:0;background:#fff;border-top:1px solid #e6ebdf;padding:7px 0 calc(7px + env(safe-area-inset-bottom));box-shadow:0 -3px 16px #00000008}
+.storefront .mobile-nav a,.storefront .mobile-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;flex:1;padding:3px;background:transparent}.storefront .mobile-nav small{font-size:11px;font-weight:600}
+.storefront dialog.immersive-detail[open]{max-height:95dvh;padding:14px}.immersive-detail .detail-photo{min-height:0}.immersive-detail .detail-photo img{max-height:280px}.immersive-detail>h2{font-size:24px}
+}
