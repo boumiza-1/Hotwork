@@ -147,3 +147,13 @@
 .admin #live-status{font-size:12px;color:#536c28}
 @media(max-width:900px){.admin{grid-template-columns:190px minmax(0,1fr)}.admin-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-dashboard-grid{grid-template-columns:1fr}.admin .admin-record{display:flex}}
 @media(max-width:650px){.admin{display:block}.admin aside{padding:12px;position:sticky;top:0;z-index:5}.admin aside .logo{margin:0 8px 10px}.admin #menu{display:flex;overflow:auto}.admin aside button{width:auto;white-space:nowrap;font-size:12px;padding:10px}.admin main{padding:16px}.admin-kpis{gap:8px}.admin .admin-kpis button{padding:14px}.admin-kpis strong{font-size:28px}.admin-welcome{padding:18px}.admin-welcome h2{font-size:22px}}
+
+.admin .hw-order-preview{border:1px solid #e1e7da;border-radius:14px;margin:16px 0;overflow:hidden;background:white}
+.admin .hw-order-preview header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 20px;background:#f7f9f4;position:static;color:#263b25}
+.hw-order-preview h3{margin:5px 0;font-size:17px}.hw-order-preview small{display:block;color:#687360;font-size:12px}
+.hw-order-status{background:#e5efc7;color:#43591f;padding:7px 12px;border-radius:6px;font-size:12px;font-weight:700}
+.hw-order-items{padding:8px 20px}.hw-order-item{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid #eef1e9}.hw-order-item:last-child{border:0}
+.hw-order-item img,.hw-order-placeholder{width:88px;height:88px;object-fit:contain;border-radius:10px;background:#f3f5ef}.hw-order-item small{margin-top:5px}
+.admin .hw-order-preview footer{display:grid;grid-template-columns:1fr 1fr 1.3fr auto;gap:14px;align-items:center;background:#eef3e3;color:#263b25;padding:16px 20px}.hw-order-preview footer strong{font-size:21px}.hw-order-preview footer button{font-size:12px}
+.admin .order-card .admin-thumb{width:96px;height:96px;object-fit:contain}.admin .order-card{margin:16px 0}
+@media(max-width:650px){.admin .hw-order-preview footer{grid-template-columns:1fr 1fr}.hw-order-item{grid-template-columns:64px minmax(0,1fr) auto;gap:8px}.hw-order-item img,.hw-order-placeholder{width:64px;height:64px}.admin .hw-order-preview header,.hw-order-items{padding:12px}.admin .hw-order-preview footer{padding:12px}}
