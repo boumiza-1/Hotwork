@@ -292,3 +292,5 @@ body.admin{background:#f7f8fa;color:#17191c;font-family:Inter,system-ui,sans-ser
 @media(max-width:950px){.storefront #products.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:720px){.storefront #products.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.storefront #products.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.storefront #products .product>a:first-child{max-height:180px}}
+
+.hw-countdown{margin:12px 0;text-align:center}.hw-countdown>small{font-size:10px;letter-spacing:1.5px}.hw-countdown>div{display:flex;justify-content:center;gap:6px;margin-top:6px}.hw-countdown span{display:flex;flex-direction:column;min-width:48px;padding:7px 5px;border-radius:8px;background:#fff;color:#181818;border:1px solid #ddd}.hw-countdown b{font-size:22px;font-variant-numeric:tabular-nums}.hw-countdown em{font-size:10px;font-style:normal;color:#666}
