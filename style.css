@@ -294,3 +294,20 @@ body.admin{background:#f7f8fa;color:#17191c;font-family:Inter,system-ui,sans-ser
 @media(max-width:520px){.storefront #products.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.storefront #products .product>a:first-child{max-height:180px}}
 
 .hw-countdown{margin:12px 0;text-align:center}.hw-countdown>small{font-size:10px;letter-spacing:1.5px}.hw-countdown>div{display:flex;justify-content:center;gap:6px;margin-top:6px}.hw-countdown span{display:flex;flex-direction:column;min-width:48px;padding:7px 5px;border-radius:8px;background:#fff;color:#181818;border:1px solid #ddd}.hw-countdown b{font-size:22px;font-variant-numeric:tabular-nums}.hw-countdown em{font-size:10px;font-style:normal;color:#666}
+
+/* Compact inline promotion strip */
+.storefront .flash{display:block;min-height:0;height:auto;padding:0;margin:12px 0 20px;background:transparent;border:0}
+.storefront .flash .promo-card{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;min-height:0;height:auto;padding:12px 16px;margin:0 0 8px;background:#f6f6f4;border:1px solid #e8e8e8;border-radius:12px}
+.storefront .flash .promo-card>small{color:#b64b00;font-size:10px;letter-spacing:.08em}
+.storefront .flash .promo-card h2{font-size:17px;margin:0;line-height:1.2}
+.storefront .flash .promo-card>p{font-size:12px;margin:0;color:#666}
+.storefront .flash .promo-card>img{width:44px;height:44px;object-fit:contain}
+.storefront .flash .hw-countdown{margin:0 0 0 auto;display:flex;align-items:center;gap:6px}
+.storefront .flash .hw-countdown>small{display:none}
+.storefront .flash .hw-countdown>div{margin:0;gap:4px}
+.storefront .flash .hw-countdown span{min-width:32px;padding:3px 4px;border-radius:5px}
+.storefront .flash .hw-countdown b{font-size:15px}
+.storefront .flash .hw-countdown em{font-size:9px}
+.storefront .flash .promo-card>button{margin:0;padding:9px 14px;font-size:12px;min-height:0;width:auto;border-radius:100px}
+.storefront .flash .promo-card:has(.hw-countdown) [data-countdown],.storefront .flash .promo-card:has(.hw-countdown) .promo-countdown{display:none}
+@media(max-width:650px){.storefront .flash .promo-card{gap:6px 10px;padding:10px}.storefront .flash .promo-card>small{display:none}.storefront .flash .promo-card h2{font-size:14px}.storefront .flash .hw-countdown{margin-left:0}.storefront .flash .promo-card>button{margin-left:auto}}
