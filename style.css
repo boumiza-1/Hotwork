@@ -277,3 +277,18 @@ body.admin{background:#f7f8fa;color:#17191c;font-family:Inter,system-ui,sans-ser
 .hw-footer-bottom{max-width:1440px;margin:32px auto 0;border-top:1px solid #393939;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#aaa}
 @media(max-width:850px){.hw-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 @media(max-width:650px){.storefront .hero,.storefront .hero:has(.hero-product-image:not([hidden])){height:auto;min-height:380px;padding:20px 18px 190px;gap:8px}.storefront .hero h1,.storefront .hero p{max-width:100%;font-size:28px}.storefront .hero p{font-size:12px}.storefront .hero-product-image{top:auto;bottom:0;right:0;width:100%;height:180px;padding:8px 40px}.storefront footer.hw-footer{padding:28px 18px 90px}.hw-footer-grid{gap:22px 14px}.hw-footer-grid>section:first-child{grid-column:1/-1}}
+
+/* Compact catalog 2027 */
+.storefront #products.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start}
+.storefront #products .product{border-radius:12px;padding-bottom:9px;min-width:0}
+.storefront #products .product>a:first-child{aspect-ratio:1/1;height:auto;max-height:220px;border-radius:11px 11px 0 0;overflow:hidden}
+.storefront #products .product>a:first-child img{width:100%;height:100%;object-fit:contain;padding:5px}
+.storefront #products .product h3{font-size:14px;line-height:1.3;margin-top:8px}
+.storefront #products .product strong{font-size:17px}
+.storefront #products .product del{font-size:11px}
+.storefront #products .product button:not(.favorite){font-size:12px;padding:8px 5px;min-height:34px}
+.storefront #products .product input{max-width:54px;padding:5px}
+@media(max-width:1200px){.storefront #products.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:950px){.storefront #products.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:720px){.storefront #products.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.storefront #products.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.storefront #products .product>a:first-child{max-height:180px}}
