@@ -1,0 +1,6 @@
+DirectoryIndex index.html
+RewriteEngine On
+
+# Keep the public homepage URL clean: /index.html -> /
+RewriteCond %{THE_REQUEST} \s/+index\.html(?:[?\s]) [NC]
+RewriteRule ^index\.html$ https://www.hotworktn.com/ [R=301,L]
